@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="O2I Practice：专注完成每一个 Unit 的题库与自适应练习系统。" />
+    <title>O2I Practice</title>
+    <style>
+      :root { --ink:#0f172a; --muted:#475569; --line:#dbe4ee; --sky:#0284c7; --sky-deep:#075985; }
+      * { box-sizing:border-box; }
+      body { margin:0; color:var(--ink); font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; background:radial-gradient(circle at 12% 0,#e0f2fe,transparent 34rem),linear-gradient(#f8fafc,#fff 48rem); }
+      main { width:min(1040px,calc(100% - 40px)); margin:auto; }
+      nav { display:flex; align-items:center; justify-content:space-between; padding:24px 0; }
+      .brand { font-weight:850; letter-spacing:-.04em; }
+      .status { color:var(--sky-deep); font-size:13px; font-weight:750; }
+      .hero { padding:92px 0 74px; max-width:730px; }
+      .eyebrow { margin:0 0 14px; color:var(--sky-deep); font-size:12px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; }
+      h1 { margin:0; font-size:clamp(3rem,8vw,6.4rem); line-height:.94; letter-spacing:-.075em; }
+      .lede { max-width:600px; margin:28px 0 0; color:var(--muted); font-size:18px; line-height:1.75; }
+      .pill { display:inline-flex; margin-top:30px; border:1px solid #bae6fd; border-radius:999px; padding:9px 13px; background:#f0f9ff; color:#075985; font-size:14px; font-weight:750; }
+      .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; padding-bottom:90px; }
+      article { min-height:180px; border:1px solid var(--line); border-radius:18px; padding:24px; background:rgba(255,255,255,.9); box-shadow:0 18px 48px rgba(15,23,42,.06); }
+      h2 { margin:0 0 10px; font-size:18px; letter-spacing:-.025em; }
+      article p { margin:0; color:var(--muted); line-height:1.65; }
+      footer { border-top:1px solid var(--line); padding:24px 0 40px; color:var(--muted); font-size:14px; }
+      @media (max-width:720px) { main{width:min(100% - 28px,1040px)} .hero{padding:64px 0 52px}.grid{grid-template-columns:1fr;padding-bottom:56px} }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav><span class="brand">O2I Practice</span><span class="status">Development preview</span></nav>
+      <section class="hero">
+        <p class="eyebrow">Adaptive practice</p>
+        <h1>专注完成<br />每一个 Unit。</h1>
+        <p class="lede">一个保持简单的题库与练习空间。管理员维护题目和 Package，学生按课程与 Unit 选择内容，系统根据作答结果调整下一题难度。</p>
+        <span class="pill">正在持续迭代</span>
+      </section>
+      <section class="grid" aria-label="产品能力">
+        <article><h2>轻量题库</h2><p>Markdown + LaTeX 与安全 HTML 双输入，支持单选、填空、JSON 批量导入和 Review。</p></article>
+        <article><h2>课程 Package</h2><p>课程、Unit、Package 三层组织，发布前可搜索选题并预览难度分布。</p></article>
+        <article><h2>自适应练习</h2><p>每题即时批改；答对倾向更难、答错倾向更简单，并完整保留练习快照。</p></article>
+      </section>
+      <footer>© O2I Practice · Static project page</footer>
+    </main>
+  </body>
+</html>
